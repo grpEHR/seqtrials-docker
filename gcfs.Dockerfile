@@ -8,7 +8,7 @@ RUN <<EOF
     wget -nv https://github.com/quarto-dev/quarto-cli/releases/download/v${QUARTO_VERSION}/quarto-${QUARTO_VERSION}-linux-${ARCH}.deb
     dpkg -i quarto-${QUARTO_VERSION}-linux-${ARCH}.deb
     echo 'options(repos = c(CRAN = sprintf("https://packagemanager.posit.co/cran/'"${CRAN_DATE}"'/bin/linux/noble-%s/%s", R.version["arch"], substr(getRversion(), 1, 3))))' > ~/.Rprofile
-    R -e "options(Ncpus = 4L); install.packages(c('SEQTaRget', 'tidyverse', 'quarto', 'tictoc', 'data.table.threads', 'remotes')); remotes::install_github('CausalInference/SEQTaRget', subdir = 'SEQTaRget')"
+    R -e "options(Ncpus = 4L); install.packages(c('SEQTaRget', 'tidyverse', 'quarto', 'tictoc', 'data.table.threads', 'remotes')); remotes::install_github('CausalInference/SEQTaRget', subdir = 'SEQTaRget', ref = 'edf8acbd3b1ae5324054c7fa3650abf63d7763dd')"
 EOF
 RUN <<EOF
    ARCH=$(dpkg --print-architecture)
