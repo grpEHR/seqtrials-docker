@@ -1,5 +1,5 @@
 FROM rocker/r-ver:4.5.3
-ARG CRAN_DATE=2026-03-20
+ARG CRAN_DATE=2026-03-21
 ARG QUARTO_VERSION=1.9.36
 RUN <<EOF
     ARCH=$(dpkg --print-architecture)
