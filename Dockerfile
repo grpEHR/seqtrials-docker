@@ -1,6 +1,6 @@
 FROM rocker/r-ver:4.5.3
-ARG QUARTO_VERSION=1.8.27
 ARG CRAN_DATE=2026-03-20
+ARG QUARTO_VERSION=1.9.36
 RUN <<EOF
     ARCH=$(dpkg --print-architecture)
     apt-get update -y; apt-get upgrade -y; apt-get install wget time # pkg-config libcurl4-openssl-dev libxml2-dev zlib1g-dev libfontconfig1-dev libssl-dev
