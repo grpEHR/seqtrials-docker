@@ -36,6 +36,8 @@ vcbuild:
     docker buildx build --pull --platform linux/arm64,linux/amd64 --tag seqtrials --file vc.Dockerfile .
 gobuild:
     docker buildx build --pull --platform linux/arm64,linux/amd64 --tag gocryptfs-encrypt --file gocryptfs.Dockerfile .
+gcfsbuild:
+    docker buildx build --pull --platform linux/arm64,linux/amd64 --tag seqtrials --file gcfs.Dockerfile .
 gopublish:
     docker tag gocryptfs-encrypt remlapmot/seqtrials:gocryptfs
     docker push remlapmot/seqtrials:gocryptfs
