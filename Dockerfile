@@ -5,6 +5,7 @@ ARG PYTHON_VERSION=3.14.3
 WORKDIR /app
 COPY pyproject.toml pyproject.toml
 RUN <<EOF
+    set -e
     ARCH=$(dpkg --print-architecture)
     apt-get update -y; apt-get upgrade -y; apt-get install wget time
     cd /tmp
