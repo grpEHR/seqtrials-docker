@@ -1,0 +1,14 @@
+[project]
+name = "20-sequential-trial-practical"
+version = "0.1.0"
+description = "Python version of the Sequential target trials short course practical using the pySEQTarget package."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "pandas>=2.3.3",
+    "pyseqtarget>=0.12.8",
+]
+
+# [tool.uv.sources]
+# pyseqtarget = { git = "https://github.com/CausalInference/pySEQTarget", branch = "devel-2026-03-29" }
