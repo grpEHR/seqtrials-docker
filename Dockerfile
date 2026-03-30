@@ -17,5 +17,5 @@ RUN <<EOF
     wget -qO- https://astral.sh/uv/install.sh | sh
     export PATH="$HOME/.local/bin:$PATH"
     uv venv --python $PYTHON_VERSION
-    uv pip install -r pyproject.toml
+    uv sync -U
 EOF
