@@ -1,6 +1,6 @@
-FROM rocker/r-ver:4.5.3
-ARG CRAN_DATE=2026-03-21
-ARG QUARTO_VERSION=1.9.36
+FROM rocker/r-ver:4.6.0
+ARG CRAN_DATE=2026-04-23
+ARG QUARTO_VERSION=1.9.37
 RUN <<EOF
     ARCH=$(dpkg --print-architecture)
     apt-get update -y; apt-get upgrade -y; apt-get install -y --no-install-recommends wget time gocryptfs fuse3
